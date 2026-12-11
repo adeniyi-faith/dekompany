@@ -1,6 +1,6 @@
 <?php
-$pageTitle = "Director's Profile";
-$pageDesc = "Profile of the Managing Director, De Kompany.";
+$pageTitle = "Director's Manifesto";
+$pageDesc = "The principles that guide leadership and work at De Kompany.";
 include 'header.php';
 ?>
 
