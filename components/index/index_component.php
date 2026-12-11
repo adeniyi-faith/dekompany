@@ -94,6 +94,17 @@
                             </div>
                         </a>
                     </div>
+
+                    <nav aria-label="Explore De Kompany" class="mx-1 mt-3 mb-2 rounded-xl border border-white/10 bg-white/[0.03] p-4">
+                        <p class="text-[10px] uppercase tracking-[0.2em] text-gray-500 font-semibold mb-3">Explore the firm</p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-2">
+                            <a href="/about/index.php" class="text-xs text-gray-300 hover:text-yellow-400 focus-visible:text-yellow-400 transition py-1">Our Vision <i class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-1 opacity-60" aria-hidden="true"></i></a>
+                            <a href="/about/team.php" class="text-xs text-gray-300 hover:text-yellow-400 focus-visible:text-yellow-400 transition py-1">Leadership Team <i class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-1 opacity-60" aria-hidden="true"></i></a>
+                            <a href="/about/pov.php" class="text-xs text-gray-300 hover:text-yellow-400 focus-visible:text-yellow-400 transition py-1">Thoughts &amp; POV <i class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-1 opacity-60" aria-hidden="true"></i></a>
+                            <a href="/about/director-profile.php" class="text-xs text-gray-300 hover:text-yellow-400 focus-visible:text-yellow-400 transition py-1">Director's Manifesto <i class="fa-solid fa-arrow-up-right-from-square text-[9px] ml-1 opacity-60" aria-hidden="true"></i></a>
+                        </div>
+                    </nav>
+
                     <p class="text-center text-[10px] text-gray-500 pb-1 mt-2">
                         &copy; 2026 De Kompany &middot; Built by <a href="https://getonlinestudio.com/" target="_blank" rel="nofollow noopener" class="text-yellow-600 font-medium hover:text-yellow-400">GetOnline Studio</a>
                     </p>
